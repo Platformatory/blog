@@ -305,6 +305,17 @@
 
 .layout-post .ss-body .mermaid { margin: 1.5rem 0; text-align: center; }
 
+/* Keep the body within the viewport on phones: long URLs and identifiers
+   wrap, and wide equations, code and media scroll or shrink in their own box. */
+.layout-post .ss-body { min-width: 0; overflow-wrap: anywhere; }
+.layout-post .ss-body pre { max-width: 100%; overflow-x: auto; overflow-wrap: normal; }
+.layout-post .ss-body table:not(.rouge-table) { overflow-wrap: break-word; }
+.layout-post .ss-body mjx-container[display="true"] { display: block; max-width: 100%; overflow-x: auto; overflow-y: hidden; }
+.layout-post .ss-body img,
+.layout-post .ss-body svg,
+.layout-post .ss-body iframe,
+.layout-post .ss-body video { max-width: 100%; }
+
 /* --------------------------------------------------------------------------
    Table of contents (collapsible card)
    -------------------------------------------------------------------------- */
